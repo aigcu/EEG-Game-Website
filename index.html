@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!--HEAD — meta, fonts, stylesheet link-->
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.youtube.com; connect-src 'none';">
+    <title>Brain Game - Emotive BCI OSC Wrapper & Unity Plugin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!--NAV — logo + navigation links-->
+<nav>
+  <a class="nav-brand" href="#">
+  <img class="nav-logo" src="images/Brain Game_Logo.png" alt="Brain Game Logo"/>
+</a>
+  <ul class="nav-links">
+    <li><a href="#team">Team</a></li>
+    <li><a href="#overview">Overview</a></li>
+    <li><a href="#photo-showcase">Photo Showcase</a></li>
+    <li><a href="#architecture">Architecture</a></li>
+    <li><a href="#pipeline">Pipeline</a></li>
+    <li><a href="#docs">Resources</a></li>
+    <li><a href="#contributors">Contributors</a></li>
+  </ul>
+</nav>
+
+<!-- HERO — headline, sub-copy, CTA buttons, pipeline diagram -->
+<section class="hero">
+  <div class="hero-content">
+    <p class="hero-eyebrow">Capstone · Grand Canyon University</p>
+    <h1>Emotiv BCI<br><em>OSC Wrapper</em><br>&amp; Unity Plugin</h1>
+    <p class="hero-sub">Brain Game is an open-source middleware platform that bridges Emotiv EEG hardware to Unity game engines — giving people with physical disabilities a way to play games, browse the web, and control a computer using only their thoughts.</p>
+    <div class="hero-actions">
+      <a href="https://github.com/jgp12777/Capstone" target="_blank" rel="noopener noreferrer" class="btn-primary">GitHub Repository</a>
+      <a href="#overview" class="btn-secondary">See the Project</a>
+    </div>
+  </div>
+  <div class="hero-video">
+    <h2 class="hero-video-label">See it in action</h2>
+    <p class="hero-video-sub">A full end-to-end demonstration of the Brain Game pipeline from Emotiv headset to Unity game output in real time.</p>
+    <div class="video-wrapper">
+      <iframe
+        src="https://www.youtube.com/embed/YOUR_VIDEO_ID"
+        title="Brain Game Demo"
+        frameborder="0"
+        allowfullscreen
+        sandbox="allow-scripts allow-presentation allow-popups allow-popups-to-escape-sandbox">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!--TEAM — headshots, roles, bios, LinkedIn links-->
+  <section id="team">
+    <div class="section-label">The Team</div>
+    <h2>Built at Grand Canyon University</h2>
+    <div class="section-intro">Four contributors across design, development, UI integration, and security.</div>
+    <div class="team-grid">
+
+      <div class="team-card">
+        <img class="headshot" src="images/josh.jpg" alt="Josh" onerror="this.style.display='none'"/>
+        <h3>Josh</h3>
+        <p class="role">Team Lead</p>
+        <ul>
+          <li>Software Architect and Design Lead</li>
+          <li>Signal Processing Pipeline</li>
+          <li>Documentation and Deadline Manager</li>
+        </ul>
+        <a class="linkedin-link" href="https://www.linkedin.com/in/josh-peek-b23a09280/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <button class="bio-toggle">Read bio </button>
+        <div class="bio-content">
+          <p>CS senior and team lead driving the vision behind this Capstone project. Backed by research experience at Canyon AI Research Lab and enterprise IT work at Grand Canyon Education, I lead this team with a focus on building solutions that are as practical as they are innovative.</p>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <img class="headshot" src="images/max.jpg" alt="Max" onerror="this.style.display='none'"/>
+        <h3>Max</h3>
+        <p class="role">Developer & Security</p>
+        <ul>
+          <li>Security Support</li>
+          <li>UPM Package Creation</li>
+          <li>WebSocket Development</li>
+        </ul>
+        <a class="linkedin-link" href="https://www.linkedin.com/in/max-mudd-a391521a3/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <button class="bio-toggle">Read bio </button>
+        <div class="bio-content">
+          <p>He is a senior majoring in Cybersecurity who played a key role in developing the WebSocket integration within the Brain Game pipeline, including its implementation with Unity. He contributed to the creation of the UPM package, which primarily handled the opening and maintaining the WebSocket connection. He also provided support to the team during both the security review process and the development of security guidelines for the pipeline.</p>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <img class="headshot" src="images/kian.jpg" alt="Kian" onerror="this.style.display='none'"/>
+        <h3>Kian</h3>
+        <p class="role">Unity Integration Developer</p>
+        <ul>
+          <li>BCIOverlayUI Design</li>
+          <li>In-game Event Bindings</li>
+          <li>Unity Testing Framework</li>
+        </ul>
+        <a class="linkedin-link" href="https://www.linkedin.com/in/kian-knudegaard-6234b82b5/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <button class="bio-toggle">Read bio </button>
+        <div class="bio-content">
+          <p>Computer Science Major focusing on the development of the Unity Plugin for this project. Backed by experience at Grand Canyon University as well as personal projects using the Unity Game Engine, I focus on helping this project be easily accessible to game developers using Unity.</p>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <img class="headshot" src="images/mac.jpg" alt="Mac" style="object-position: center 22%;" onerror="this.style.display='none'"/>
+        <h3>Mac</h3>
+        <p class="role">QA & Security</p>
+        <ul>
+          <li>Security Review & Guidelines</li>
+          <li>Technical Documentation</li>
+          <li>Website Design & Development</li>
+          <li>OSC Wrapper Development</li>
+        </ul>
+        <a class="linkedin-link" href="https://www.linkedin.com/in/macguirebrand" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <button class="bio-toggle">Read bio </button>
+        <div class="bio-content">
+          <p>Senior specializing in cybersecurity and quality assurance. Led the security review and developed security guidelines for the Brain Game pipeline, ensuring the codebase met production-grade standards. Owned technical documentation across the full project lifecycle, built and designed the project website, and contributed directly to the OSC Wrapper development. Strengthened hands-on skills in secure software validation, end-to-end system testing, and translating complex technical work into accessible documentation.</p>
+        </div>
+      </div>
+
+
+    </div>
+  </section>
+  
+
+<!--OVERVIEW — mission, audience cards, what-it-is callout, how-it-works steps-->
+<section id="overview">
+  <div class="section-label">Overview</div>
+  <h2>Why We Built It</h2>
+  <p class="section-intro">Traditional assistive technology has come a long way, but for people living with ALS, paralysis, cerebral palsy, or other conditions that limit physical movement, the options remain limited, expensive, and often out of reach. We built Brain Game because we believe interacting with technology shouldn't require hands. It should require only a thought.</p>
+
+  <div class="overview-sub">Who It's For</div>
+  <div class="audience-grid">
+    <div class="audience-card">
+      <h4>Gamers with Physical Disabilities</h4>
+      <p>People living with ALS, paralysis, or limited motor control who want to play video games without a controller or keyboard. Brain Game translates mental commands directly into game inputs no hands required.</p>
+    </div>
+    <div class="audience-card">
+      <h4>Web & Computer Users</h4>
+      <p>Individuals with conditions like cerebral palsy or spinal cord injuries who struggle with traditional input devices. Brain Game opens a path to browsing the web and controlling a computer through thought alone.</p>
+    </div>
+    <div class="audience-card">
+      <h4>Researchers & Developers</h4>
+      <p>Teams building the next generation of assistive BCI applications who need a reliable, open, developer-friendly middleware layer to build on top of — without starting from scratch.</p>
+    </div>
+  </div>
+
+  <div class="overview-callout">
+    <div class="overview-callout-left">
+      <div class="overview-sub">What It Is</div>
+    </div>
+    <div class="overview-callout-right">
+      <p> Brain Game is a complete middleware system that reads brain activity through an Emotiv EEG headset, translates those signals into reliable commands, and delivers them to a Unity game or computer application in real time. It is the missing layer between raw neural data and meaningful digital interaction — built to be accessible, open source, and easy to deploy.</p>
+    </div>
+  </div>
+
+  <div class="overview-sub">How It Works</div>
+  <div class="how-steps">
+    <div class="how-step">
+      <div class="step-num">1</div>
+      <div class="step-body">
+        <h4>Wear the Headset</h4>
+        <p>The Emotiv EPOC X headset reads electrical brain activity and streams mental command signals via the EmotivBCI OSC protocol.</p>
+      </div>
+    </div>
+    <div class="how-step">
+      <div class="step-num">2</div>
+      <div class="step-body">
+        <h4>Signal Gets Filtered</h4>
+        <p>The Brain Game OSC Wrapper receives the raw signal and runs it through a four-stage filter pipeline removing noise, false triggers, and redundant data.</p>
+      </div>
+    </div>
+    <div class="how-step">
+      <div class="step-num">3</div>
+      <div class="step-body">
+        <h4>Commands Stream to Unity</h4>
+        <p> Clean, reliable commands are broadcast over WebSocket to the Unity plugin, which maps them to in-game actions in real time. </p>
+      </div>
+    </div>
+    <div class="how-step">
+      <div class="step-num">4</div>
+      <div class="step-body">
+        <h4>You're in Control</h4>
+        <p>The game responds to your thoughts — move forward, turn left, interact all without touching a single button.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+ <!--Photo Showcase-->
+  <section id="photo-showcase">
+    <div class="section-label">Photo Showcase</div>
+    <h2>Live at the Showcase</h2>
+    <p class="section-intro">A look at the Brain Game team presenting our project to faculty and peers at Grand Canyon University.</p>
+    <div class="photo-grid">
+      <img src="images/showcase1.jpg" alt="Team presenting Brain Game">
+      <img src="images/showcase2.jpg" alt="Demo at Grand Canyon University">
+      <img src="images/showcase3.jpg" alt="EEG headset demonstration">
+      <img src="images/showcase4.jpg" alt="Brain Game showcase event">
+    </div>
+  </section>
+
+<!-- Architecture -->
+  <section id="architecture">
+    <div class="section-label">System Architecture</div>
+    <h2>The Tech Behind Brain Game</h2>
+<p class="section-intro">Brain Game is built on a clean, modular C# architecture six namespaced modules that take a raw EEG signal and turn it into a reliable game command in under 200ms.</p>
+
+    <div class="arch-flow">
+      <div class="arch-node">Emotiv → UdpReceiver</div>
+      <div class="arch-arrow">→</div>
+      <div class="arch-node accent">OscParser → SignalFilter</div>
+      <div class="arch-arrow">→</div>
+      <div class="arch-node">ActionMapper → WebSocketServer</div>
+    </div>
+
+    <div class="modules-grid">
+      <div class="module-card">
+        <h4>Config</h4>
+        <p>appsettings.json parsing and validation. 12-Factor App compliant all configuration externalized, no hardcoded values.</p>
+      </div>
+      <div class="module-card">
+        <h4>Models</h4>
+        <p>OSC message DTOs and action mappings. Clean data transfer objects decoupled from processing logic.</p>
+      </div>
+      <div class="module-card">
+        <h4>Networking</h4>
+        <p>UdpReceiver on port 7400 and WebSocketServer on port 8080 with exponential backoff reconnect logic.</p>
+      </div>
+      <div class="module-card">
+        <h4>Processing</h4>
+        <p>SignalFilter pipeline with hysteresis band, 150ms debounce window, and 15Hz rate limiter. The core reliability layer.</p>
+      </div>
+      <div class="module-card">
+        <h4>Input</h4>
+        <p>ActionMapper and keyboard emulation via Win32 SendInput API. Decoupled portability layer for any downstream consumer.</p>
+      </div>
+      <div class="module-card">
+        <h4>Logging</h4>
+        <p>Structured logging with Serilog integration. Full observability into pipeline state and signal decisions.</p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- 5. Pipeline -->
+  <section id="pipeline">
+    <div class="section-label">Signal Processing Pipeline</div>
+    <h2>Four stages from noise to command</h2>
+    <p class="section-intro">Raw EEG mental command signals are unreliable by nature. The pipeline applies progressively stricter filters to deliver stable game-ready events to Unity.</p>
+
+    <div class="pipeline-float-right">
+    <div class="pipeline">
+      <div class="pipe-node">Emotiv EPOC X Headset</div>
+      <div class="pipe-connector">
+        <div class="pipe-line"></div>
+        <div class="pipe-label">EmotivBCI OSC</div>
+        <div class="pipe-tip">▾</div>
+      </div>
+
+      <div class="pipe-node">UDP Receiver · Port 7400</div>
+      <div class="pipe-connector">
+        <div class="pipe-line"></div>
+        <div class="pipe-tip">▾</div>
+      </div>
+
+      <div class="pipe-node accent">OscParser → SignalFilter</div>
+      <div class="pipe-connector">
+        <div class="pipe-line"></div>
+        <div class="pipe-label">Action Mapper</div>
+        <div class="pipe-tip">▾</div>
+      </div>
+
+      <div class="pipe-node">WebSocket Server · Port 8080</div>
+      <div class="pipe-connector">
+        <div class="pipe-line"></div>
+        <div class="pipe-label">RFC 6455</div>
+        <div class="pipe-tip">▾</div>
+      </div>
+
+      <div class="pipe-node">Unity UPM Plugin</div>
+    </div>
+    </div>
+
+    <div class="pipeline-stages">
+      <div class="stage">
+        <div class="stage-num">1</div>
+        <div class="stage-body">
+          <h4>Confidence Gate</h4>
+          <p>Hysteresis band with <code>0.6 ON</code> threshold and <code>0.5 OFF</code> threshold prevents flickering from borderline confidence values.</p>
+        </div>
+      </div>
+      <div class="stage">
+        <div class="stage-num">2</div>
+        <div class="stage-body">
+          <h4>Debounce Filter</h4>
+          <p><code>150ms</code> stability window eliminates false spike activations and noise-induced command triggers.</p>
+        </div>
+      </div>
+      <div class="stage">
+        <div class="stage-num">3</div>
+        <div class="stage-body">
+          <h4>Rate Limiter</h4>
+          <p><code>15Hz</code> cap drops redundant frames, reducing WebSocket bandwidth while maintaining responsive gameplay.</p>
+        </div>
+      </div>
+      <div class="stage">
+        <div class="stage-num">4</div>
+        <div class="stage-body">
+          <h4>Action Mapper</h4>
+          <p>Translates mental commands to game actions: <code>push → moveForward</code>, <code>pull → moveBackward</code>, <code>left → turnLeft</code>, <code>right → turnRight</code>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Resources -->
+  <section id="docs">
+    <div class="section-label">Documentation & Resources</div>
+    <h2>Project resources</h2>
+    <p class="section-intro">IEEE 830-compliant documentation, source code, test suites, and appendices from the full project lifecycle.</p>
+    <div class="docs-grid">
+
+      <a class="doc-item" href="https://github.com/jgp12777/Capstone" target="_blank" rel="noopener noreferrer">
+        <div class="doc-icon">💻</div>
+        <div class="doc-meta">
+          <h4>GitHub Repository</h4>
+          <p>Full source — orchestrator, Unity UPM plugin, xUnit test suite, and sample scene.</p>
+        </div>
+        <div class="doc-badge">GitHub</div>
+      </a>
+
+      <a class="doc-item" href="https://jgp12777.atlassian.net/wiki/spaces/Capstone" target="_blank" rel="noopener noreferrer">
+        <div class="doc-icon">📖</div>
+        <div class="doc-meta">
+          <h4>Confluence Wiki</h4>
+          <p>Architecture diagrams, setup guides, and consolidated IEEE 830 documentation.</p>
+        </div>
+        <div class="doc-badge">Wiki</div>
+      </a>
+
+      <a class="doc-item" href="https://jgp12777.atlassian.net/jira/software/projects/SMP/boards/1" target="_blank" rel="noopener noreferrer">
+        <div class="doc-icon">📋</div>
+        <div class="doc-meta">
+          <h4>Jira Sprint Board</h4>
+          <p>Backlog, work breakdown structure, and iteration planning.</p>
+        </div>
+        <div class="doc-badge">Jira</div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- Contributors -->
+  <section id="contributors">
+    <div class="section-label">Contributors</div>
+    <h2>Special Thanks</h2>
+    <p class="section-intro">Individuals outside the core team who made meaningful contributions to the Brain Game project.</p>
+
+    <div class="contributor-card">
+      <img class="headshot" src="images/peter.jpg" alt="Peter Ross" onerror="this.style.display='none'"/>
+      <div class="contributor-info">
+        <h3>Peter Ross</h3>
+        <p class="role">Brand &amp; Design</p>
+        <ul>
+          <li>Logo and brand identity</li>
+          <li>Visual design assets</li>
+          <li>Brand guidelines</li>
+        </ul>
+        <div class="contributor-links">
+          <a class="linkedin-link" href="https://www.linkedin.com/in/prossdesigns/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!--SCRIPTS — main script loaded at end of body for performance-->
+<script src="script.js"></script>
+</body>
+</html>
